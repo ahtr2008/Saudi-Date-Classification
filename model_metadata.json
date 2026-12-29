@@ -1,0 +1,29 @@
+{
+  "model_name": "EfficientNet-B0",
+  "architecture": "efficientnet_b0",
+  "class_names": [
+    "Ajwa",
+    "Galaxy",
+    "Medjool",
+    "Meneifi",
+    "Nabtat Ali",
+    "Rutab",
+    "Shaishe",
+    "Sokari",
+    "Sugaey"
+  ],
+  "img_size": 224,
+  "resize_size": 256,
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "dataset_url": "https://www.kaggle.com/datasets/wadhasnalhamdan/date-fruit-image-dataset-in-controlled-environment",
+  "selection_rule": "best epoch by validation accuracy"
+}
