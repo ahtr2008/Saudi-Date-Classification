@@ -1,0 +1,9 @@
+image,true,prediction,confidence,correct
+Sokari/Sokari Date (124).JPG,Sokari,Sokari,0.9805048108100891,True
+Meneifi/Meneifi Date (85).JPG,Meneifi,Rutab,0.4642636477947235,False
+Shaishe/Shaishe Date (31).JPG,Shaishe,Shaishe,0.849354088306427,True
+Ajwa/Ajwa Date (37).JPG,Ajwa,Ajwa,0.9982388019561768,True
+Sokari/Sokari Date (105).JPG,Sokari,Sokari,0.8829125761985779,True
+Galaxy/Galaxy Date (42).JPG,Galaxy,Meneifi,0.3439379632472992,False
+Sokari/Sokari Date (99).JPG,Sokari,Sokari,0.9559019207954407,True
+Ajwa/Ajwa Date (30).JPG,Ajwa,Ajwa,0.9972733855247498,True

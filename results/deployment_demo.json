@@ -1,0 +1,19 @@
+{
+  "prediction": "Sokari",
+  "softmax_score": 0.9805048108100891,
+  "top3": [
+    {
+      "variety": "Sokari",
+      "softmax_score": 0.9805048108100891
+    },
+    {
+      "variety": "Shaishe",
+      "softmax_score": 0.00834945309907198
+    },
+    {
+      "variety": "Nabtat Ali",
+      "softmax_score": 0.00806349702179432
+    }
+  ],
+  "note": "Classification is limited to the nine training varieties; scores are not calibrated guarantees."
+}

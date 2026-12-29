@@ -1,0 +1,2 @@
+Model,Val Accuracy,Val Precision,Val Recall,Val Macro F1,Test Accuracy,Test Precision,Test Recall,Test Macro F1,CPU ms/photo,Parameter size (MiB),epochs,lr,trainable_parameters,total_parameters,best_epoch,best_val_accuracy_pct,train_seconds,weighted_loss,architecture
+EfficientNet-B0,0.9518072289156626,0.9587020179321704,0.9518157130226097,0.9540147985080321,0.9196787148594378,0.9287452028020504,0.9211961289739068,0.9229854143194269,40.57769285000177,15.331562042236328,5,0.001,11529,4019077,5,95.18072289156626,903.4458783790001,True,efficientnet_b0

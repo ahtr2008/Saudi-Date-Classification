@@ -1,0 +1,18 @@
+{
+  "dataset": "wadhasnalhamdan/date-fruit-image-dataset-in-controlled-environment",
+  "candidate_images": 1658,
+  "valid_unique_images": 1658,
+  "exact_duplicates_removed": 0,
+  "unreadable_files": [],
+  "class_names": [
+    "Ajwa",
+    "Galaxy",
+    "Medjool",
+    "Meneifi",
+    "Nabtat Ali",
+    "Rutab",
+    "Shaishe",
+    "Sokari",
+    "Sugaey"
+  ]
+}
