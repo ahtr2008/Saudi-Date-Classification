@@ -1,4 +1,9 @@
 # Saudi Date Variety Classification
+**Project Author:** Turki Abdullah Almalki (تركي عبدالله المالكي)
+
+**Course:** Computer Vision for Developers – SDAIA Academy
+
+**Year:** 2026
 
 ## Project Overview
 An image-classification project for Computer Vision for Developers (SDAIA Academy). Given one photograph of a date fruit, the system returns the predicted Saudi date variety and a softmax score. Based on the academy's course-provided `Date_Fruit_Final_Project.ipynb` exercise; this focused implementation uses one architecture, EfficientNet-B0, with portable deployment.
